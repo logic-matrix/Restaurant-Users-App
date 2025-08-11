@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:restaurant_users_app/styles/style.dart';
 
 class forgetpassword extends StatelessWidget {
   const forgetpassword({super.key});
@@ -6,10 +7,10 @@ class forgetpassword extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.white,
+      backgroundColor: kPrimaryColor,
       appBar: AppBar(
         title: Text("Forget Password"),
-        backgroundColor: Colors.green,
+        backgroundColor: kPrimaryColor,
       ),
       body: Center(
         child: Padding(

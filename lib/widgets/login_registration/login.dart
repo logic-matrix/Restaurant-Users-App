@@ -4,6 +4,7 @@ import 'package:get/get.dart';
 import 'package:restaurant_users_app/components/components.dart';
 import 'package:restaurant_users_app/routes/app_routes.dart';
 import 'package:restaurant_users_app/styles/style.dart';
+import 'package:restaurant_users_app/widgets/login_registration/forgetpassword.dart';
 
 class login extends StatefulWidget {
   const login({super.key});
@@ -16,7 +17,7 @@ class _loginState extends State<login> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: backgroundColor,
+      backgroundColor: kPrimaryColor,
       body: Container(
         padding: EdgeInsets.all(10),
         child: Column(
@@ -46,11 +47,12 @@ class _loginState extends State<login> {
             elevatedButton(
               text: "Login",
               onPressed: () {
-                Get.offAllNamed(AppRoutes.home);
+                Get.toNamed(AppRoutes.forgetpassword);
               },
               color: Colors.black,
             ),
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 Text("Don't have account?"),
                 textButton(

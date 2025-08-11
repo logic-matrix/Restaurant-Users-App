@@ -1,5 +1,6 @@
 import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter/material.dart';
+import 'package:restaurant_users_app/styles/style.dart';
 
 ////////////////////////////////////////
 ///////////Text Form Field/////////////
@@ -92,7 +93,7 @@ Widget profileButton({
   required VoidCallback onTap,
   Color iconColor = Colors.black,
   Color textColor = Colors.black,
-  Color backgroundColor = const Color.fromARGB(255, 168, 168, 168),
+  Color backgroundColor = kAccentColor,
   double elevation = 1.0,
 }) {
   return Card(

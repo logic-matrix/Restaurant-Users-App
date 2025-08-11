@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 const Color backgroundColor = Colors.green;
 
 // Other shared colors
-const Color kPrimaryColor = Colors.green;
+const Color kPrimaryColor = Color.fromARGB(255, 192, 200, 193);
 const Color kAccentColor = Colors.orange;
 
 // Text styles

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:restaurant_users_app/styles/style.dart';
 import 'package:restaurant_users_app/widgets/login_registration/registration.dart';
 
 class splash_screen extends StatefulWidget {
@@ -27,10 +28,10 @@ class _splash_screenState extends State<splash_screen> {
 
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.green,
+      backgroundColor: kPrimaryColor,
       body: Center(
         child: const Text(
-          'GroFast',
+          'Restaurant Users App',
           style: TextStyle(
             fontSize: 24,
             fontWeight: FontWeight.bold,

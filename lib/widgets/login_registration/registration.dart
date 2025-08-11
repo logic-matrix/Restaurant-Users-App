@@ -16,8 +16,7 @@ class _registrationState extends State<registration> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: backgroundColor,
-      appBar: AppBar(backgroundColor: Colors.green),
+      backgroundColor: kPrimaryColor,
       body: SingleChildScrollView(
         child: Container(
           padding: EdgeInsets.all(15),

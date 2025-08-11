@@ -1,6 +1,7 @@
 // ignore: depend_on_referenced_packages
 import 'package:google_nav_bar/google_nav_bar.dart';
 import 'package:flutter/material.dart';
+import 'package:restaurant_users_app/styles/style.dart';
 
 class bottomnavigationbar extends StatefulWidget {
   const bottomnavigationbar({super.key});
@@ -31,10 +32,10 @@ class _bottomnavigationbarState extends State<bottomnavigationbar> {
             padding: const EdgeInsets.symmetric(horizontal: 15, vertical: 10),
             child: GNav(
               gap: 8,
-              backgroundColor: Colors.green,
+              backgroundColor: kPrimaryColor,
               activeColor: Colors.white,
               color: Colors.grey[600],
-              tabBackgroundColor: Colors.green,
+              tabBackgroundColor: kAccentColor,
               padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 12),
               selectedIndex: _selectedIndex,
               onTabChange: (index) {
